@@ -10,7 +10,7 @@ Lưu ngày 29/12/2026 từ các skill và plugin đang bật trên tài khoản 
 ## Tổng quan
 
 - Skill đứng riêng: 17 (chép nội dung 5, chỉ liệt kê 12)
-- Plugin: 9, cung cấp 157 skill/command
+- Plugin: 10, cung cấp 165 skill/command
 
 ## Skill tự tạo (`my-skills/`)
 
@@ -66,6 +66,7 @@ Tất cả cài từ thư mục plugin của Anthropic (`anthropic-plugin-direct
 | [code-review](plugins/code-review) | 1.0.1 | Anthropic | 0 | 1 | 0 | 0 | [link](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-review) | Apache-2.0 |
 | [feature-dev](plugins/feature-dev) | 1.0.1 | Anthropic | 0 | 1 | 3 | 0 | [link](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/feature-dev) | Apache-2.0 |
 | [gitlab](plugins/gitlab) | - | GitLab | 0 | 0 | 0 | 1 | [link](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/gitlab) | Apache-2.0 (theo repo) |
+| [text-to-cad](plugins/text-to-cad) | 0.11.21 | earthtojake | 8 | 0 | 0 | 0 | [link](https://github.com/earthtojake/text-to-cad) | MIT |
 
 ## C. Chi tiết từng plugin
 
@@ -326,6 +327,24 @@ Nguồn: https://github.com/anthropics/claude-plugins-official/tree/main/externa
 
 
 Kết nối MCP khai báo: gitlab
+
+### text-to-cad
+
+The text-to-cad plugin gives your agent local workflows for generating 3D models as STEP, GLB, STL or 3MF files. It also does design for manufacturing checks, generates engineering drawings, and connects to popular 3D printing, sheet metal and CNC fabrication services.
+
+Nguồn: https://github.com/earthtojake/text-to-cad
+
+
+| Skill | Mô tả (bản gốc tiếng Anh) |
+|---|---|
+| [cad](plugins/text-to-cad/skills/cad/SKILL.md) | Designs and edits 3D CAD - parametric parts, assemblies, mechanisms and 2D cut profiles, written as build123d Python and shown live in the… |
+| [engineering-drawing](plugins/text-to-cad/skills/engineering-drawing/SKILL.md) | Makes an engineering drawing of a part as a PDF, projected from its 3D geometry so the drawing follows the model, with dimensioned orthographic… |
+| [fea](plugins/text-to-cad/skills/fea/SKILL.md) | Checks whether a part, or an assembly of bonded parts, is strong enough under its loads, as a linear static stress study (FEA). |
+| [pcb](plugins/text-to-cad/skills/pcb/SKILL.md) | Designs, edits and reviews KiCad circuit boards and schematics (.kicad_pcb, .kicad_sch). |
+| [print3d](plugins/text-to-cad/skills/print3d/SKILL.md) | Gets a part 3D printed - slices an .stl, .3mf or .obj into G-code with OrcaSlicer and, for a Bambu Lab printer, hands it to Bambu's own app. |
+| [render](plugins/text-to-cad/skills/render/SKILL.md) | Renders photoreal images and videos of a text-to-cad model, a STEP or an xbf with Blender - a hero shot, a product or README picture, a turntable,… |
+| [robot-simulation](plugins/text-to-cad/skills/robot-simulation/SKILL.md) | Writes and reviews robot and world descriptions (URDF, SRDF, MJCF) for ROS, MoveIt and MuJoCo. |
+| [sendcutsend](plugins/text-to-cad/skills/sendcutsend/SKILL.md) | Checks DXF and STEP files against SendCutSend.com's ordering guide, catalog and specs before an order. |
 
 ## Không nằm trong bản lưu
 
