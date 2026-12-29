@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TVTask</title>
+<link rel="stylesheet" href="/app.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header class="top">
+  <strong class="brand">TVTask</strong>
+  <nav id="nav" aria-label="Màn hình">
+    <a href="#/orders">Đơn hàng</a>
+    <a href="#/today">Hôm nay</a>
+    <a href="#/customers">Khách hàng</a>
+    <a href="#/shops">Shop</a>
+    <a href="#/log">Nhật ký</a>
+  </nav>
+  <button id="pause" type="button" hidden></button>
+</header>
+<div id="banners"></div>
+<main id="main" tabindex="-1"><p class="muted">Đang tải…</p></main>
+<div id="toast" role="status" hidden></div>
+<dialog id="dialog"></dialog>
+</body>
+</html>

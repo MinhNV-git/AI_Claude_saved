@@ -1,0 +1,26 @@
+{
+  "admins": [
+    {
+      "id": "admin1",
+      "priority": 1,
+      "zalo_name": "Zalo name of boss 1",
+      "phone": "Zalo phone number of boss 1",
+      "chats": ["Private chat with boss 1", "Internal group"],
+      "can": ["quote", "deal", "order", "reply", "cancel"]
+    },
+    {
+      "id": "admin2",
+      "priority": 2,
+      "zalo_name": "Zalo name of boss 2",
+      "phone": "Zalo phone number of boss 2",
+      "chats": ["Internal group"],
+      "can": ["quote", "reply"]
+    }
+  ],
+  "admin_message_max_age_hours": 24,
+  "customer_group_pattern": "^TrungViet_([^_]+)_",
+  "reminders": {
+    "customer_waiting_hours": 0.5,
+    "shop_waiting_hours": 24
+  }
+}

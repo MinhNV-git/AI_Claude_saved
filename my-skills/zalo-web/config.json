@@ -1,0 +1,10 @@
+{
+  "group_name": {
+    "format": "<company>_<customer_code>_<description>",
+    "fields": {
+      "company": "TrungViet",
+      "customer_code": null,
+      "description": null
+    }
+  }
+}

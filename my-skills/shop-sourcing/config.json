@@ -1,0 +1,17 @@
+{
+  "sourcing_sites": [
+    { "name": "1688", "url": "https://www.1688.com", "language": "zh-CN", "currency": "CNY" },
+    { "name": "Taobao", "url": "https://www.taobao.com", "language": "zh-CN", "currency": "CNY" }
+  ],
+  "search": {
+    "max_candidates": 5,
+    "max_market_websites": 5
+  },
+  "china_warehouses": [
+    { "name": null, "address": null }
+  ],
+  "chat": {
+    "max_shops_per_request": 5
+  },
+  "report_language": "vi"
+}

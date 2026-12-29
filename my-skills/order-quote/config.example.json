@@ -1,0 +1,12 @@
+{
+  "company": {
+    "name": null,
+    "address": null,
+    "phone": null,
+    "email": null,
+    "tax_code": null
+  },
+  "exchange_rate": null,
+  "valid_days": null,
+  "notes": []
+}
