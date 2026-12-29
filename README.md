@@ -12,6 +12,14 @@ Lưu ngày 29/12/2026 từ các skill và plugin đang bật trên tài khoản 
 - Skill đứng riêng: 17 (chép nội dung 5, chỉ liệt kê 12)
 - Plugin: 9, cung cấp 157 skill/command
 
+## Skill tự tạo (`my-skills/`)
+
+Nguồn: thư mục `TV_task/skills` trên máy `debian`.
+
+| Skill | Công dụng |
+|---|---|
+| [screen-capture](my-skills/screen-capture) | Đưa cửa sổ ứng dụng hoặc tab trình duyệt ra trước, chụp màn hình, cắt phần cần lấy; mở ứng dụng theo yêu cầu (Linux, Windows) |
+
 ## A. Skill đứng riêng
 
 ### Đã lưu nội dung (Apache-2.0)
